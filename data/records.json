@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 21:00",
+  "updated_at": "2027-01-02 05:00",
   "total_target_colleges": 11,
   "universities": [
     {
@@ -15,7 +15,7 @@
       "rate_str": "24.3 : 1",
       "prev_year": "신설",
       "progress_pct": null,
-      "latest_time": "21:00",
+      "latest_time": "05:00",
       "url": "https://ratio.uwayapply.com/Sl5KOldCL0pmJSY6Jko3ZlRm",
       "is_placeholder": false,
       "history": [
@@ -3147,6 +3147,13 @@
           "datetime_label": "01-01 21:00",
           "applicants": 219,
           "rate": 24.3
+        },
+        {
+          "date": "2027-01-02",
+          "time": "05:00",
+          "datetime_label": "01-02 05:00",
+          "applicants": 219,
+          "rate": 24.3
         }
       ]
     },
@@ -3163,7 +3170,7 @@
       "rate_str": "10.2 : 1",
       "prev_year": "10.0 : 1",
       "progress_pct": 102.0,
-      "latest_time": "21:00",
+      "latest_time": "05:00",
       "url": "https://ratio.uwayapply.com/Sl5KOldCL0pmJSY6Jko3ZlRm",
       "is_placeholder": false,
       "history": [
@@ -6286,6 +6293,13 @@
           "date": "2027-01-01",
           "time": "21:00",
           "datetime_label": "01-01 21:00",
+          "applicants": 458,
+          "rate": 10.2
+        },
+        {
+          "date": "2027-01-02",
+          "time": "05:00",
+          "datetime_label": "01-02 05:00",
           "applicants": 458,
           "rate": 10.2
         }
@@ -10657,7 +10671,7 @@
       "rate_str": "17.5 : 1",
       "prev_year": "신설",
       "progress_pct": null,
-      "latest_time": "21:00",
+      "latest_time": "05:00",
       "url": "https://ratio.uwayapply.com/Sl5KOldCL0pmJSY6Jko3ZlRm",
       "is_placeholder": false,
       "history": [
@@ -13817,6 +13831,13 @@
           "datetime_label": "01-01 21:00",
           "applicants": 70,
           "rate": 17.5
+        },
+        {
+          "date": "2027-01-02",
+          "time": "05:00",
+          "datetime_label": "01-02 05:00",
+          "applicants": 70,
+          "rate": 17.5
         }
       ]
     },
@@ -13833,7 +13854,7 @@
       "rate_str": "24.0 : 1",
       "prev_year": "신설",
       "progress_pct": null,
-      "latest_time": "21:00",
+      "latest_time": "05:00",
       "url": "https://ratio.uwayapply.com/Sl5KOldCL0pmJSY6Jko3ZlRm",
       "is_placeholder": false,
       "history": [
@@ -16963,6 +16984,13 @@
           "date": "2027-01-01",
           "time": "21:00",
           "datetime_label": "01-01 21:00",
+          "applicants": 144,
+          "rate": 24.0
+        },
+        {
+          "date": "2027-01-02",
+          "time": "05:00",
+          "datetime_label": "01-02 05:00",
           "applicants": 144,
           "rate": 24.0
         }
